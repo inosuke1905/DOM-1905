@@ -3,7 +3,6 @@ const container = document.querySelector(".container")
 let count = 0;
 button.addEventListener("click", function() {
 
-
 if (count < 49) {
 
 count++;

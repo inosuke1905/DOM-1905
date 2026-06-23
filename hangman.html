@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Hangman</title>
+  <link rel="stylesheet" href="stylesheet.css">
+</head>
+<body class="style">
+
+  <h1>Hangman</h1>
+
+  <div id="schermwoord">
+    <input type="text" id="woordinput" placeholder="Voer een woord in">
+    <button type="button" onclick="startSpel()">Start</button>
+  </div>
+
+  <div id="schermspel" style="display:none">
+    <p id="streepjes"></p>
+    <input type="text" id="letterinput" maxlength="1" placeholder="letter">
+    <button type="button" onclick="raadLetter()">Submit</button>
+    <p id="attempts"></p>
+    <p id="bericht"></p>
+  </div>
+
+  <script src="JShangman.js"></script>
+
+</body>
+</html>
